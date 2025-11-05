@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+:root {
+  --light-bg: #f4f4f4;
+  --dark-bg: #222;
+  --primary: #007bff;
+  --text-dark: #333;
+  --text-light: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--light-bg);
+  color: var(--text-dark);
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 10px 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav ul li a.active, nav ul li a:hover {
+  border-bottom: 2px solid white;
+}
+
+.btn {
+  background: var(--primary);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+/* Progress Bars */
+.progress {
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 80%;
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  height: 20px;
+  background: var(--primary);
+  width: 0;
+  transition: width 1.5s;
+}
+
+/* Projects */
+.project {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: var(--dark-bg);
+  color: var(--text-light);
+}
+
+/* Clock */
+#digital-clock {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+input, textarea {
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+}

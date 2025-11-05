@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="projects-page">
+    <h2>My Projects</h2>
+
+    <div class="filter">
+      <label for="tech-filter">Filter by technology:</label>
+      <select id="tech-filter">
+        <option value="all">All</option>
+        <option value="javascript">JavaScript</option>
+        <option value="react">React</option>
+      </select>
+    </div>
+
+    <div class="project-list">
+      <div class="project" data-tech="react">
+        <h3>Final Year Project: Smart Waste Management</h3>
+        <p><strong>Description:</strong> An IoT-based system to monitor and manage waste levels in bins.</p>
+        <p><strong>Technologies:</strong> React, Node.js, Arduino</p>
+        <p><strong>Problem:</strong> Inefficient garbage collection schedules.</p>
+        <p><strong>Unique Proposition:</strong> Real-time data and optimized collection routes.</p>
+        <p><strong>Competitors:</strong> SmartBin, EcoTrack</p>
+        <a href="#" class="btn">GitHub Repo</a>
+      </div>
+
+      <div class="project" data-tech="javascript">
+        <h3>Weather Forecast App</h3>
+        <p><strong>Description:</strong> A simple weather app fetching live data from an API.</p>
+        <p><strong>Technologies:</strong> JavaScript, OpenWeather API</p>
+        <p><strong>Problem:</strong> Difficulty accessing quick and accurate weather updates.</p>
+        <p><strong>Unique Proposition:</strong> Minimal design, fast loading, live updates.</p>
+        <p><strong>Competitors:</strong> AccuWeather, Weather.com</p>
+        <a href="#" class="btn">Live Demo</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
